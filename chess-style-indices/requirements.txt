@@ -1,0 +1,10 @@
+# Install with:  pip install -r requirements.txt
+# Tip: after your analysis runs, capture the exact versions you used with `pip freeze`
+# and send them over so they can be listed in the paper's Methods section.
+
+python-chess>=1.9      # imported as `chess`; PGN parsing and board state
+zstandard>=0.20        # streaming decompression of the Lichess .zst dump
+numpy>=1.23
+pandas>=1.5
+scipy>=1.9             # scipy.stats: correlations and t-tests
+matplotlib>=3.6        # figures
